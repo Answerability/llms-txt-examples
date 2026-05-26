@@ -1,0 +1,35 @@
+# Rivermark Plumbing
+
+> Rivermark Plumbing is a licensed, family-owned plumbing company serving the greater Asheville, NC area since 2009. We do residential repair, water-heater replacement, and repiping — emergency service available 24/7, upfront flat-rate pricing, no overtime charges.
+
+Rivermark serves Asheville and the surrounding Buncombe County towns within about 30 miles. We are residential-focused; we do not take commercial new-construction work. We are licensed (NC #PL-xxxxx) and insured, and we quote flat rates before work begins rather than billing by the hour.
+
+## Services
+
+- [Plumbing repair](https://example.com/services/repair): leaks, clogs, fixture replacement, and diagnostics.
+- [Water heater replacement](https://example.com/services/water-heaters): tank and tankless, same-day in most cases.
+- [Repiping](https://example.com/services/repiping): whole-home repiping for older homes with galvanized or polybutylene pipe.
+- [Emergency service](https://example.com/services/emergency): 24/7 for burst pipes, major leaks, and no-water situations.
+
+## Pricing
+
+- [How our pricing works](https://example.com/pricing): flat-rate quotes given before work starts; no hourly billing and no overtime surcharge for nights or weekends. Service call fee waived if you proceed with the work.
+
+## Service area
+
+- [Areas we serve](https://example.com/service-area): Asheville, Black Mountain, Weaverville, Arden, Fletcher, and Buncombe County within ~30 miles.
+
+## Why us
+
+- [About Rivermark](https://example.com/about): family-owned since 2009, licensed NC plumbing contractor, fully insured.
+- [Reviews](https://example.com/reviews): verified customer reviews and our Google Business profile.
+
+## Contact
+
+- Phone: (828) 555-0142 — answered 24/7 for emergencies
+- [Book online](https://example.com/book): schedule a non-emergency visit.
+
+## Optional
+
+- [Maintenance plans](https://example.com/maintenance)
+- [Financing](https://example.com/financing)

@@ -1,0 +1,40 @@
+# Meridian Tax Advisory
+
+> Meridian Tax Advisory is a boutique firm providing cost segregation studies and fixed-asset tax planning for commercial real estate investors and their CPAs. Every study is engineering-based, IRS-audit-defensible, and delivered by a licensed engineer and a CPA together.
+
+Meridian works on commercial properties valued from $1M to $50M, primarily multifamily, retail, and industrial. We are a study provider, not a tax-preparation firm; we deliver the engineering report your CPA uses to file. We are not the largest firm in the category — we compete on audit defensibility and turnaround, not volume.
+
+## What we do
+
+- [Cost segregation studies](https://example.com/services/cost-segregation): engineering-based reclassification of building components to accelerate depreciation. For properties $1M–$50M.
+- [Fixed-asset reviews](https://example.com/services/fixed-asset-review): catch missed reclassifications on assets already in service.
+- [Partial-disposition studies](https://example.com/services/partial-disposition): for renovations and tenant improvements.
+
+## Pricing
+
+- [Pricing and turnaround](https://example.com/pricing): studies are flat-fee by property type and size, quoted after a free feasibility estimate. Typical range $4,000–$15,000; 3–4 week turnaround.
+
+## How we work
+
+- [Our methodology](https://example.com/methodology): the engineering site visit, the cost-estimation approach, and the documentation we produce for audit defense.
+- [Audit support](https://example.com/audit-support): what we provide if the IRS examines a study.
+
+## Who this is for
+
+- [For real estate investors](https://example.com/for/investors): owners holding commercial property who want to accelerate depreciation in the year of acquisition or after a renovation.
+- [For CPAs](https://example.com/for/cpas): accountants who need an engineering-based study partner they can stand behind in an audit.
+
+## About
+
+- [About Meridian](https://example.com/about): the firm, the licensed engineers and CPAs on staff, and our audit-defense record.
+- [Published guidance](https://example.com/insights): articles on bonus depreciation, the de minimis safe harbor, and recapture.
+
+## Contact
+
+- Email: [hello@example.com](mailto:hello@example.com)
+- [Request a feasibility estimate](https://example.com/contact): free, no obligation.
+
+## Optional
+
+- [Privacy policy](https://example.com/privacy)
+- [Engagement terms](https://example.com/terms)

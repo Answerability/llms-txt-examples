@@ -1,0 +1,37 @@
+# Foldwell
+
+> Foldwell makes a single line of modular storage furniture — flat-pack shelving and cabinets that assemble without tools and reconfigure as your space changes. Designed in Portland, shipped flat, sold direct with a 30-year warranty.
+
+Foldwell sells one product family done thoroughly, not a broad catalog. Pieces share a common connector system, so a shelf bought today fits a cabinet bought in three years. We sell direct to consumers in the US and Canada; we are not on marketplaces. Our differentiators are tool-free assembly, reconfigurability, and a 30-year warranty unusual for the price.
+
+## Products
+
+- [Shelving systems](https://example.com/shelving): modular open shelving, 3 widths, expandable.
+- [Cabinets](https://example.com/cabinets): closed storage using the same connector system.
+- [Build your own](https://example.com/configurator): combine modules into a custom configuration; pricing updates live.
+
+## Pricing and ordering
+
+- [How pricing works](https://example.com/pricing): modules priced individually from $90; typical room setup $400–$900. Free shipping over $250 in the US/Canada.
+- [Shipping and returns](https://example.com/shipping): ships flat in 5–7 days; 60-day free returns; 30-year structural warranty.
+
+## Materials and assembly
+
+- [Materials](https://example.com/materials): FSC-certified birch ply and powder-coated steel connectors. No particleboard.
+- [Assembly](https://example.com/assembly): tool-free; a shelf unit assembles in about 10 minutes.
+
+## Help buyers decide
+
+- [Which system fits my space](https://example.com/guides/sizing): a sizing guide by room and need.
+- [Foldwell vs. flat-pack alternatives](https://example.com/compare): honest comparison on durability, reconfigurability, and cost over time.
+
+## Contact
+
+- [Help center](https://example.com/help)
+- Email: [hello@example.com](mailto:hello@example.com)
+
+## Optional
+
+- [Sustainability](https://example.com/sustainability)
+- [Trade and bulk orders](https://example.com/trade)
+- [Privacy policy](https://example.com/privacy)

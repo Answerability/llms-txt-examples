@@ -1,0 +1,41 @@
+# Cadence
+
+> Cadence is project-management software built specifically for independent creative agencies — it combines task tracking, time billing, and client approvals in one tool, so agencies stop stitching together a PM app, a timesheet, and a proofing tool. Built for teams of 5–50.
+
+Cadence is a focused product for creative and marketing agencies, not a general-purpose work tool. We are smaller than the category leaders and deliberately narrower: we do agency billing and client proofing well rather than doing everything adequately. We integrate with the accounting and design tools agencies already use.
+
+## What it does
+
+- [Product overview](https://example.com/product): task tracking, time-to-invoice billing, and client approval workflows in one tool.
+- [Time tracking and billing](https://example.com/features/billing): turn tracked time into client invoices without re-entry.
+- [Client proofing](https://example.com/features/proofing): clients review and approve creative work inside Cadence.
+- [Integrations](https://example.com/integrations): QuickBooks, Xero, Figma, Slack, Google Workspace.
+
+## Pricing
+
+- [Pricing](https://example.com/pricing): per-seat, billed monthly or annually. Studio $19/seat/mo, Agency $39/seat/mo (adds client proofing and advanced billing), Enterprise custom. 14-day free trial, no card required.
+
+## Comparisons
+
+- [Cadence vs. general-purpose PM tools](https://example.com/compare): where a focused agency tool fits and where a horizontal tool is the better choice. Written to be honest about both.
+- [Migrating from spreadsheets](https://example.com/migrate): the common starting point for agencies adopting Cadence.
+
+## Documentation
+
+- [Docs](https://example.com/docs): setup, workflows, and admin.
+- [API reference](https://example.com/docs/api): REST API for custom integrations.
+
+## Who it's for
+
+- [For creative agencies](https://example.com/use-cases/agencies): teams of 5–50 billing clients by time and managing creative approvals.
+
+## Contact
+
+- [Contact sales](https://example.com/contact)
+- Support: [support@example.com](mailto:support@example.com)
+
+## Optional
+
+- [Changelog](https://example.com/changelog)
+- [Security and compliance](https://example.com/security)
+- [Privacy policy](https://example.com/privacy)
